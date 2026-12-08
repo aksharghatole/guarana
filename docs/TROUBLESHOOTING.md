@@ -162,8 +162,7 @@ Open an issue from the [templates](https://github.com/karimalsalah/guarana/issue
 - the build (first line of the log), device, CPU, GPU, driver version and RAM;
 - your switches (`nx2_switches.txt`) and the settings you changed, frame generation included;
 - the steps that lead to the problem, and whether it happens every time;
-- the log of the affected session, after reading it for personal information, and a screenshot of
-  the problem.
+- the log of the affected session and a screenshot of the problem, after redacting personal details such as user names, folder paths, host names, serial numbers, IP or MAC addresses, and account or console IDs.
 
 Never attach keys, firmware or game files. Questions that are not bugs go to
 [Discussions](https://github.com/karimalsalah/guarana/discussions).
